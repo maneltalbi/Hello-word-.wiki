@@ -1,3 +1,3 @@
 ## **Wiki**
-[Home] (https://github.com/maneltalbi/Hello-word-/wiki)
+[Home](https://github.com/maneltalbi/Hello-word-/wiki)
 
